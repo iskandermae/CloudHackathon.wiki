@@ -1,0 +1,1 @@
+1. Create web client https://blog.miguelgrinberg.com/post/writing-a-javascript-rest-client
